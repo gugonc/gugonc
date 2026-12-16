@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Gustavo Gonçalves">
+<style>
+.sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Liberation Mono',Menlo,monospace}
+
+.up{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pop{opacity:0;animation:pop .45s cubic-bezier(.3,1.4,.5,1) forwards}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+.pop,.up{transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.2s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(3);opacity:0}}
+.shine{animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-260px)}100%{transform:translateX(1460px)}}
+.flow{animation:flow 6s linear infinite}@keyframes flow{to{transform:translateX(-600px)}}
+</style>
+<defs>
+<clipPath id="frame"><rect width="1200" height="96" rx="18"/></clipPath>
+<linearGradient id="fg" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect"><stop offset="0" stop-color="#F79315"/><stop offset=".5" stop-color="#C2410C"/><stop offset="1" stop-color="#be185d"/></linearGradient><clipPath id="fl"><rect x="24" y="8" width="1152" height="80" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="96" fill="#0d1117"/><rect x="24" y="8" width="1152" height="80" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><g clip-path="url(#fl)"><rect class="flow" x="24" y="8" width="1752" height="4" fill="url(#fg)"/></g><text x="600.0" y="52" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#ffffff">Obrigado pela visita! 👋</text><text x="600.0" y="74" text-anchor="middle" class="mono" font-size="13" fill="#8b949e">Gustavo Gonçalves · Curitiba, PR</text>
+</g>
+</svg>
